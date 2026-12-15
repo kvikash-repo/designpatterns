@@ -1,0 +1,7 @@
+equals() and hashcode() contracts
+---------------------------------
+-> Always override hashCode() if we override equals()
+-> Override equals() and hashCode() for value objects
+-> Be aware of the traps of extending classes that have overridden equals() and hashCode()
+-> Consider using an IDE or a third-party library for generating the equals() and hashCode() methods
+-> Consider using EqualsVerifier to test our implementation

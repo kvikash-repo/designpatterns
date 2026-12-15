@@ -1,0 +1,80 @@
+OO Basics
+---------
+- Abstraction
+- Encapsulation
+- Polymorphism
+- Inheritance
+
+OO Principles
+-------------
+- Encapsulate what varies.
+- Favor composition over inheritence.
+- Program to interfaces, not implementations.
+- Strive for loosely coupled designs between objects that interact.
+- Classes should be open for extension, but closed for modification.
+- depend upon abstractions. Do not depend upon concrete classes. 
+
+
+OO Patterns
+-----------
+Strategy
+-------- 
+defines a family of algorithms, encapsulates each one, and makes them 
+interchangeable. Strategy lets the algorithm vary independently from clients that use it.
+
+
+Observer
+--------
+The Observer Pattern defines a one-to-many dependency between objects so that when one 
+object changes state, all of its dependents are notified and updated automatically.
+
+Decorator
+---------
+The Decorator Pattern attaches additional responsibilities to an object dynamically. 
+Decorators provide a flexible alternative to sub classing for extending functionality.
+
+Factory
+-------
+The Factory Method Pattern defines an interface for creating an object, but lets subclasses decide which 
+class to instantiate. Factory Method lets a class defer instantiation to subclasses.
+
+Abstract Factory
+----------------
+The Abstract Factory Pattern provides an interface for creating families of related or dependent objects 
+without specifying their concrete classes.
+
+Singleton
+---------
+The Singleton Pattern ensures a class has only one instance, and provides a global point of access to it.
+
+
+/******************/
+
+Abstract class
+--------------
+Declaring a class abstract only means that you don't allow it to be instantiated on its own.
+
+Declaring a method abstract means that subclasses have to provide an implementation for that method.
+
+/******************/
+
+
+Builder Pattern
+----------------
+It is used to construct a complex object step by step and the final step will return the object
+
+Adaptor Pattern
+---------------
+The adapter pattern convert the interface of a class into another interface clients expect. 
+Adapter lets classes work together that couldn’t otherwise because of incompatible interfaces.
+
+Facade Pattern (the name suggests, it means the face of the building)
+--------------
+It hides the complexities of the system and provides an interface to the client from where the client can access the system.
+
+why facade?
+-----------
+The facade pattern is appropriate when you have a complex system that you want to expose to clients in a simplified way, 
+or you want to make an external communication layer over an existing system which is incompatible with the system. 
+Facade deals with interfaces, not implementation. 
+Its purpose is to hide internal complexity behind a single interface that appears simple on the outside.
